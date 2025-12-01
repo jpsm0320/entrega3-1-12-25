@@ -1,0 +1,37 @@
+#pokemon-card {
+    color: white !important;
+    font-weight: 500;
+}
+
+#pokemon-card p,
+#pokemon-card h2 {
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+/* ----- ESTILOS POR TIPO DE POKÉMON ----- */
+
+.type-normal  { background-color: #A8A77A; color: #000; }
+.type-fire    { background-color: #EE8130; color: #fff; }
+.type-water   { background-color: #6390F0; color: #fff; }
+.type-electric{ background-color: #F7D02C; color: #000; }
+.type-grass   { background-color: #7AC74C; color: #000; }
+.type-ice     { background-color: #96D9D6; color: #000; }
+.type-fighting{ background-color: #C22E28; color: #fff; }
+.type-poison  { background-color: #A33EA1; color: #fff; }
+.type-ground  { background-color: #E2BF65; color: #000; }
+.type-flying  { background-color: #A98FF3; color: #000; }
+.type-psychic { background-color: #F95587; color: #fff; }
+.type-bug     { background-color: #A6B91A; color: #000; }
+.type-rock    { background-color: #B6A136; color: #000; }
+.type-ghost   { background-color: #735797; color: #fff; }
+.type-dragon  { background-color: #6F35FC; color: #fff; }
+.type-dark    { background-color: #705746; color: #fff; }
+.type-steel   { background-color: #B7B7CE; color: #000; }
+.type-fairy   { background-color: #D685AD; color: #000; }
+
+/* Para deixar o card mais bonito */
+#pokemon-card {
+    transition: 0.3s;
+    border-radius: 15px;
+    padding: 20px;
+}
